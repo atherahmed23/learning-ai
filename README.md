@@ -22,9 +22,23 @@ LangChain | SQL | GitHub
 
 ## Daily Progress
 
-| Day | Topic | Status |
-|-----|-------|--------|
-| 01 | GitHub and NumPy Fundamentals | In Progress |
+| Day | Topic | Quiz Score | Status |
+|-----|-------|------------|--------|
+| 01 | GitHub and NumPy Fundamentals | 90% | ✅ Completed |
+
+## Day 01 - Key Learnings
+
+- GitHub repositories, branches, commits and pull requests
+- NumPy arrays and vectorization
+- Statistical calculations
+- Boolean indexing and conditional filtering
+- Conditional operations using np.where()
+- Calculating machine learning model accuracy
+
+### Practical Exercise
+Analyzed fictional Arsenal match data using NumPy to
+calculate goals, wins, draws, losses, clean sheets,
+win percentage and total league points.
 
 ## Projects
 
