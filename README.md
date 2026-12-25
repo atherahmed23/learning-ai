@@ -22,9 +22,12 @@ LangChain | SQL | GitHub
 
 ## Daily Progress
 
-| Day | Topic | Quiz Score | Status |
-|-----|-------|------------|--------|
-| 01 | GitHub and NumPy Fundamentals | 90% | ✅ Completed |
+| Day | Topic | Key Concepts | Status |
+|-----|-------|--------------|--------|
+| 01 | NumPy Fundamentals | Arrays, vectorization, Boolean indexing, conditional operations, GitHub setup | ✅ Completed |
+| 02 | Python & Data Manipulation | Functions, dictionaries, matrices, Pandas, filtering, sorting, feature engineering | ✅ Completed |
+| 03 | Data Cleaning & Exploratory Data Analysis | CSV files, missing values, Matplotlib, Seaborn, data visualization | ⏳ Upcoming |
+
 
 ## Day 01 - Key Learnings
 
@@ -40,6 +43,17 @@ Analyzed fictional Arsenal match data using NumPy to
 calculate goals, wins, draws, losses, clean sheets,
 win percentage and total league points.
 
+### Day 02 — Premier League Analytics Tool
+
+Built a football analytics tool using Python, NumPy and Pandas to:
+
+- Calculate league points, goal differences and win percentages.
+- Filter teams using Boolean indexing.
+- Classify team performance using conditional operations.
+- Generate sorted league standings.
+- Apply reusable functions and vectorized calculations.
+
+**Technologies:** Python, NumPy, Pandas
 ## Projects
 
 - [ ] Premier League Analytics
